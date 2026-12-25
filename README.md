@@ -50,4 +50,4 @@ src/
 - `prefers-reduced-motion` disables the drifting background, tilt and reveals.
 - The site is fully static: `next build` prerenders the one route.
 # sameeh-portfolio
-                                                                                  
+                                                                                   
